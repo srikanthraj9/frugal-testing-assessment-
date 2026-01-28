@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Intelligent Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>User Registration</h2>
+
+    <div id="topError" class="top-error"></div>
+    <div id="successMsg" class="success-msg"></div>
+
+    <form id="regForm">
+
+      <div class="form-group">
+        <label>First Name *</label>
+        <input type="text" id="firstName" />
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Last Name *</label>
+        <input type="text" id="lastName" />
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Email *</label>
+        <input type="email" id="email" />
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Phone *</label>
+        <input type="text" id="phone" placeholder="+1XXXXXXXXXX"/>
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Gender *</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Country</label>
+        <select id="country"></select>
+      </div>
+
+      <div class="form-group">
+        <label>State</label>
+        <select id="state"></select>
+      </div>
+
+      <div class="form-group">
+        <label>City</label>
+        <select id="city"></select>
+      </div>
+
+      <div class="form-group">
+        <label>Password *</label>
+        <input type="password" id="password" />
+        <div id="strengthMeter"></div>
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Confirm Password *</label>
+        <input type="password" id="confirmPassword" />
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <input type="checkbox" id="terms"> I agree to Terms *
+        <small class="error"></small>
+      </div>
+
+      <button id="submitBtn" disabled>Register</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
